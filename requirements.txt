@@ -1,0 +1,7 @@
+ultralytics==8.2.103
+opencv-python==4.8.1.78
+pandas==2.1.4
+matplotlib==3.8.2
+numpy==1.24.4
+Pillow==10.1.0
+PyInstaller==6.2.0
